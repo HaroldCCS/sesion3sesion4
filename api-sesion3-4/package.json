@@ -1,0 +1,19 @@
+{
+  "name": "api-sesion3-4",
+  "version": "1.0.0",
+  "description": "API REST con CORS y ORM Sequelize (relacion uno-a-muchos) - Ingenieria Web II - Sesiones 3 y 4",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/scripts/seed.js",
+    "consultas": "node src/scripts/consultas.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "sequelize": "^6.37.3",
+    "sqlite3": "^5.1.7"
+  }
+}
